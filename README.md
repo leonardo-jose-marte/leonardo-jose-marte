@@ -167,7 +167,7 @@
     <td width="33%" valign="top">
       <a href="https://youtu.be/uekN_XPSeeI"><img src="https://i.ytimg.com/vi/uekN_XPSeeI/mqdefault.jpg" alt="Clase 1: Te enseño a instalar y configurar Go (Golang) en Windows como nadie lo hace" width="100%" /></a><br />
       <a href="https://youtu.be/uekN_XPSeeI"><strong>Clase 1: Te enseño a instalar y configurar Go (Golang) en Windows como nadie lo hace</strong></a><br />
-      <sub>68 visualizaciones · 10 nov 2026</sub>
+      <sub>73 visualizaciones · 10 nov 2026</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://youtu.be/LGdT1h6pGNs"><img src="https://i.ytimg.com/vi/LGdT1h6pGNs/mqdefault.jpg" alt="Curso de Programación con Python para Análisis De Datos desde cero: Clase 1-install &amp; config" width="100%" /></a><br />
@@ -194,7 +194,7 @@
     <td width="33%" valign="top">
       <a href="https://youtu.be/SJqYWyofoqI"><img src="https://i.ytimg.com/vi/SJqYWyofoqI/mqdefault.jpg" alt="Cómo Instalar Node.js en Windows con NVM y Corepack | Evita Errores con pnpm y Yarn" width="100%" /></a><br />
       <a href="https://youtu.be/SJqYWyofoqI"><strong>Cómo Instalar Node.js en Windows con NVM y Corepack | Evita Errores con pnpm y Yarn</strong></a><br />
-      <sub>126 visualizaciones · 12 oct 2026</sub>
+      <sub>128 visualizaciones · 12 oct 2026</sub>
     </td>
   </tr>
 </table>
