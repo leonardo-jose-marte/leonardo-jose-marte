@@ -19,21 +19,16 @@
           <!-- Fila 1 -->
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/python-light.png"/>
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/cs.png"/>
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/rust.png"/>
+          <img width="30" src=".github/assets/icons/ramdon-icon-png/typescript.png"/>
           <br>
           <!-- Fila 2 -->
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/javascript.png"/>
-          <img width="30" src=".github/assets/icons/ramdon-icon-png/typescript.png"/>
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/html.png"/>
+          <img width="30px" src=".github/assets/icons/ramdon-icon-png/css.png"/>
+          <img width="30px" src=".github/assets/icons/ramdon-icon-png/javascript.png"/>
           <br>
           <!-- Fila 3 -->
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/css.png"/>
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/react-light.png"/>
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/bootstrap.png"/>
-          <br>
-          <!-- Fila 4 -->
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/nodejs-light.png"/>
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/expressjs-light.png"/>
           <img width="30" src=".github/assets/icons/ramdon-icon-png/dotnet.png"/>
         </kbd>
       </td>
@@ -46,23 +41,17 @@
           <!-- Fila 1 -->
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/fastapi.png"/>
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/django.png"/>
-          <img width="30" src=".github/assets/icons/ramdon-icon-png/vercel-light.png"/>
-          <br>
-          <!-- Fila 2 -->
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/sqlite.png"/>
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/mysql-dark.png"/>
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/postgresql-light.png"/>
           <br>
-          <!-- Fila 3 -->
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/supabase-light.png"/>
+          <!-- Fila 2 -->
+          <img width="30px" src=".github/assets/icons/ramdon-icon-png/mysql-dark.png"/>
           <img width="30px" src=".github/assets/icons/microsoft-all-icon/Microsoft SQL Server 2025 icon.svg"/>
-          <img width="30px" src=".github/assets/icons/database/All-database/duckdb.svg"/>
+          <img width="30px" src=".github/assets/icons/ramdon-icon-png/supabase-light.png"/>
           <br>
-          <!-- Fila 4 -->
-          <img width="30" src=".github/assets/icons/ramdon-icon-png/selenium.png"/>
+          <!-- Fila 3 -->
+           <img width="30" src=".github/assets/icons/ramdon-icon-png/selenium.png"/>
           <img width="30" src=".github/assets/icons/ramdon-icon/Playwrite.svg"/>
           <img width="30" src=".github/assets/icons/prgraming-leng/airflow-svgrepo-com.svg"/>
-        </kbd>
       </td>
 
   <td width="15"></td>
@@ -82,13 +71,8 @@
           <br>
           <!-- Fila 3 -->
           <img width="30" src=".github/assets/icons/ramdon-icon/seaborn-icon.svg"/>
-          <img width="30" src=".github/assets/icons/ramdon-icon/Ploty.svg"/>
           <img width="30" src=".github/assets/icons/ramdon-icon/Matplotlib.svg"/>
-          <br>
-          <!-- Fila 4 -->
-          <img width="30" src=".github/assets/icons/prgraming-leng/svg.svg"/>
-          <img width="30" src=".github/assets/icons/libraries/d3dotjs.svg">
-          <img width="30" src=".github/assets/icons/libraries/chartjs.svg"/>
+          <img width="30" src=".github/assets/icons/ramdon-icon-png/pycharm-dark.png"/>
         </kbd>
       </td>
 
@@ -112,11 +96,6 @@
           <img width="30px" src=".github/assets/icons/ramdon-icon-png/vscode-light.png"/>
           <img width="30" src=".github/assets/icons/ramdon-icon-png/postman.png"/>
           <br>
-          <!-- Fila 4 -->
-          <img width="30" src=".github/assets/icons/ramdon-icon-png/pycharm-dark.png"/>
-          <img width="30" src=".github/assets/icons/ramdon-icon-png/webstorm-dark.png"/>
-          <img width="30" src=".github/assets/icons/ramdon-icon-png/idea-dark.png"/>
-        </kbd>
       </td>
 
   <td width="15"></td>
@@ -131,18 +110,13 @@
           <br>
           <!-- Fila 2 -->
           <img width="30" src=".github/assets/icons/ramdon-icon-png/docker.png"/>
-          <img width="30" src=".github/assets/icons/prgraming-leng/json-official-svgrepo-com.svg"/>
-          <img width="30px" src=".github/assets/icons/ramdon-icon-png/githubactions-light.png"/>
+          <img width="30px" src=".github/assets/icons/ramdon-icon/junie-color.svg"/>
+          <img width="30px" src=".github/assets/icons/microsoft-all-icon/copilot color.svg"/>
           <br>
           <!-- Fila 3 -->
           <img width="30px" src=".github/assets/icons/ramdon-icon/cursor.svg"/>
           <img width="30px" src=".github/assets/icons/AI-icon/claude-color.svg"/>
           <img width="30px" src=".github/assets/icons/AI-icon/codex-color.svg"/>
-          <br>
-          <!-- Fila 4 -->
-          <img width="30px" src=".github/assets/icons/microsoft-all-icon/copilot color.svg"/>
-          <img width="30px" src=".github/assets/icons/ramdon-icon/junie-color.svg"/>
-          <img width="30px" src=".github/assets/icons/AI-icon/openrouter-color.svg"/>
           <br>
           <!-- Fila 5 (Espacio de respaldo limpio para nivelar estéticamente) -->
           <span style="display:inline-block; width:30px; height:30px;"></span>
